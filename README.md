@@ -1,0 +1,2 @@
+# Obsidian
+GitNote Repository
